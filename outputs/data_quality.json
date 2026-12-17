@@ -1,0 +1,51 @@
+{
+  "raw_rows": 7728394,
+  "after_dedup": 7626056,
+  "duplicates_removed": 102338,
+  "invalid_target_removed": 0,
+  "invalid_time_removed": 0,
+  "clean_rows": 7626056,
+  "late_weather_rows": 3736887,
+  "null_counts_after_cleaning": {
+    "Severity": 0,
+    "start_time": 0,
+    "year": 0,
+    "month": 0,
+    "hour": 0,
+    "weekday": 0,
+    "state": 0,
+    "city": 0,
+    "lat": 0,
+    "lng": 0,
+    "temperature": 3875662,
+    "humidity": 3880560,
+    "visibility": 3882590,
+    "weather": 0,
+    "daylight": 0,
+    "junction": 0,
+    "crossing": 0,
+    "traffic_signal": 0,
+    "stop": 0,
+    "railway": 0
+  },
+  "severity_counts": {
+    "1": 65570,
+    "2": 6063625,
+    "3": 1295235,
+    "4": 201626
+  },
+  "year_counts": {
+    "2016": 409977,
+    "2017": 716277,
+    "2018": 891374,
+    "2019": 952781,
+    "2020": 1105266,
+    "2021": 1551409,
+    "2022": 1753157,
+    "2023": 245815
+  },
+  "input_partitions": 23,
+  "cpu_cores": 2,
+  "spark_version": "4.0.1",
+  "runtime_seconds": 711.1
+}
